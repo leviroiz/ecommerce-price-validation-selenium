@@ -23,7 +23,7 @@ The original workflow was used to validate pricing information in an e-commerce 
 | Regular price validation | **245 product references** |
 | Pricing inconsistencies identified | **101 references** |
 | Variant matrix validation | **244 references** |
-| Variant correction workflow | **192 matrices** |
+| Variant correction workflow | **193 matrices** |
 | Divergence × stock analysis | **20 divergences** |
 
 These figures come from separate execution snapshots and are included only to show the scale of the original problem. They are not demo results or success-rate claims.
